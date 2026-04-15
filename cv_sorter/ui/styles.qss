@@ -1,0 +1,211 @@
+
+QMainWindow, QWidget {
+    background: #eef2ff;
+    color: #111827;
+    font-family: "Segoe UI", "Inter", Arial, sans-serif;
+    font-size: 13px;
+}
+
+QWidget#PageRoot {
+    background: #eef2ff;
+}
+
+QFrame#TopBar {
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(124, 58, 237, 0.10);
+    border-radius: 18px;
+}
+
+QLabel#TopBarTitle {
+    font-size: 14px;
+    font-weight: 800;
+    color: #334155;
+    background: transparent;
+}
+
+QFrame#Card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(124, 58, 237, 0.14);
+    border-radius: 24px;
+}
+
+QFrame#IlloCard {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 rgba(255,255,255,0.94),
+        stop:1 rgba(237,233,254,0.92)
+    );
+    border: 1px solid rgba(124, 58, 237, 0.16);
+    border-radius: 24px;
+}
+
+QLabel#PageTitle {
+    font-size: 34px;
+    font-weight: 900;
+    color: #111827;
+    background: transparent;
+}
+
+QLabel#PageSubtitle {
+    font-size: 15px;
+    font-weight: 600;
+    color: #667085;
+    background: transparent;
+}
+
+QLabel#SectionTitle {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    color: #475467;
+    text-transform: uppercase;
+    background: transparent;
+}
+
+QLabel#FolderTitle {
+    font-size: 15px;
+    font-weight: 900;
+    color: #111827;
+    background: transparent;
+}
+
+QLabel#FolderMeta,
+QLabel#BodyText,
+QLabel#HelperText {
+    color: #667085;
+    background: transparent;
+}
+
+QLabel#BodyText {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#HelperText {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton {
+    min-height: 42px;
+    padding: 0 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    background: rgba(255, 255, 255, 0.95);
+    color: #111827;
+    font-weight: 700;
+}
+
+QPushButton:hover {
+    background: rgba(124, 58, 237, 0.08);
+    border: 1px solid rgba(124, 58, 237, 0.30);
+}
+
+QPushButton:pressed {
+    background: rgba(124, 58, 237, 0.14);
+}
+
+QPushButton#PrimaryButton {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #e9d5ff,
+        stop:1 #8b5cf6
+    );
+    color: #111827;
+    border: 1px solid rgba(124, 58, 237, 0.30);
+    font-size: 14px;
+    font-weight: 900;
+}
+
+QPushButton#PrimaryButton:hover {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #e9d5ff,
+        stop:1 #7c3aed
+    );
+}
+
+QPushButton#SecondaryButton {
+    background: rgba(255, 255, 255, 0.95);
+    color: #111827;
+    border: 1px solid rgba(124, 58, 237, 0.20);
+    font-weight: 800;
+}
+
+QPushButton#GhostButton {
+    background: rgba(255, 255, 255, 0.6);
+    color: #334155;
+    border: 1px solid rgba(148, 163, 184, 0.30);
+}
+
+QPushButton#DangerButton {
+    background: rgba(254, 242, 242, 0.95);
+    color: #991b1b;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+QPushButton#SmallPill {
+    min-height: 34px;
+    border-radius: 999px;
+    padding: 0 14px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+QLineEdit, QTextEdit, QComboBox {
+    min-height: 42px;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(148, 163, 184, 0.30);
+    border-radius: 14px;
+    padding: 0 12px;
+    color: #111827;
+    selection-background-color: #c4b5fd;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border: 1px solid rgba(124, 58, 237, 0.45);
+}
+
+QTreeWidget {
+    background: rgba(255,255,255,0.96);
+    border: 1px solid rgba(124, 58, 237, 0.12);
+    border-radius: 18px;
+    padding: 6px;
+    outline: none;
+}
+
+QTreeWidget::item {
+    padding: 10px 6px;
+}
+
+QTreeWidget::item:selected {
+    background: rgba(124, 58, 237, 0.10);
+    color: #111827;
+    border-radius: 10px;
+}
+
+QHeaderView::section {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 10px 8px;
+    color: #475467;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+QStatusBar {
+    background: rgba(255, 255, 255, 0.72);
+    color: #475467;
+    border-top: 1px solid rgba(148, 163, 184, 0.20);
+}
+
+QLabel#Badge {
+    background: rgba(124, 58, 237, 0.10);
+    border: 1px solid rgba(124, 58, 237, 0.20);
+    border-radius: 999px;
+    padding: 6px 12px;
+    color: #6d28d9;
+    font-size: 12px;
+    font-weight: 900;
+}

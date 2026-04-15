@@ -1,0 +1,11 @@
+.venv_build/
+Organizacion_CV/
+__pycache__/
+*.pyc
+*.sqlite3
+*.exe
+*.dll
+*.pak
+build/
+dist/
+.cv_index/
